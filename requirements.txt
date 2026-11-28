@@ -1,0 +1,8 @@
+numpy>=1.26,<2.2
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+tensorflow-cpu>=2.16
+jupyter>=1.0
+nbconvert>=7.0
